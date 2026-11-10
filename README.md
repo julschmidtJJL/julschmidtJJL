@@ -1,6 +1,6 @@
-## Julius Schmidt | Strategy, Analytics & Applied AI
+## Julius Schmidt | Strategy, Operations & Applied AI
 
-Numbers first, then AI. I turn business questions into numbers, processes and tools. Six years as co-founder of JJLab UG taught me to think a company through in numbers, and what a tool has to earn inside it. B.Sc. Business Informatics, Leuphana University Lüneburg.
+I turn business questions into numbers, processes and tools. Six years as co-founder and managing director of JJLab UG taught me to think a company through in numbers, and what a tool has to earn inside it. B.Sc. Business Informatics, Leuphana University Lüneburg.
 
 Hamburg, Germany | Open to: AI Product Manager | Strategy & Business Development | Chief of Staff | Founding Team
 
